@@ -1,0 +1,235 @@
+.page { padding: 2.5rem 0 4rem; min-height: 100vh; }
+
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 0 2rem;
+}
+
+.header {
+  display: flex;
+  align-items: flex-start;
+  justify-content: space-between;
+  margin-bottom: 2rem;
+  gap: 1rem;
+  flex-wrap: wrap;
+}
+
+.title {
+  font-size: 2rem;
+  font-weight: 800;
+  letter-spacing: -1px;
+}
+
+.sub { color: var(--text-secondary); margin-top: 0.25rem; }
+
+.btnAdd {
+  padding: 0.7rem 1.5rem;
+  background: var(--gradient);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 600;
+  font-size: 0.95rem;
+  transition: opacity 0.2s;
+  white-space: nowrap;
+}
+.btnAdd:hover { opacity: 0.85; }
+
+/* Form */
+.form {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 16px;
+  padding: 2rem;
+  margin-bottom: 2rem;
+}
+
+.formTitle {
+  font-size: 1.2rem;
+  font-weight: 700;
+  margin-bottom: 1.5rem;
+}
+
+.formGrid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1rem;
+  margin-bottom: 1rem;
+}
+
+.field {
+  display: flex;
+  flex-direction: column;
+  gap: 0.4rem;
+  margin-bottom: 1rem;
+}
+
+.field label {
+  font-size: 0.85rem;
+  font-weight: 600;
+  color: var(--text-secondary);
+}
+
+.hint { font-weight: 400; color: var(--primary-light); }
+
+.field input,
+.field select,
+.field textarea {
+  background: var(--bg-input);
+  border: 1px solid var(--border);
+  border-radius: 8px;
+  padding: 0.7rem 1rem;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  transition: border-color 0.2s;
+  outline: none;
+  width: 100%;
+}
+
+.field input:focus,
+.field select:focus,
+.field textarea:focus {
+  border-color: var(--primary);
+}
+
+.field select { cursor: pointer; }
+.field textarea { resize: vertical; }
+
+.skillsGrid {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  margin-top: 0.25rem;
+}
+
+.skillBtn {
+  padding: 0.35rem 0.85rem;
+  border: 1px solid var(--border);
+  border-radius: 999px;
+  background: transparent;
+  color: var(--text-secondary);
+  font-size: 0.83rem;
+  transition: all 0.15s;
+}
+
+.skillBtn:hover { border-color: var(--primary); color: var(--primary-light); }
+.skillActive { border-color: var(--primary) !important; background: rgba(108,99,255,0.15) !important; color: var(--primary-light) !important; font-weight: 600; }
+
+.btnSubmit {
+  padding: 0.8rem 2rem;
+  background: var(--gradient);
+  border: none;
+  border-radius: 10px;
+  color: white;
+  font-weight: 700;
+  font-size: 1rem;
+  margin-top: 0.5rem;
+  transition: opacity 0.2s;
+}
+.btnSubmit:hover { opacity: 0.85; }
+
+.success {
+  background: rgba(72, 187, 120, 0.1);
+  border: 1px solid rgba(72, 187, 120, 0.3);
+  border-radius: 8px;
+  padding: 0.75rem 1rem;
+  color: var(--success);
+  margin-bottom: 1rem;
+  font-size: 0.9rem;
+}
+
+/* Search */
+.searchRow { margin-bottom: 1.5rem; }
+
+.searchInput {
+  width: 100%;
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 10px;
+  padding: 0.8rem 1.25rem;
+  color: var(--text-primary);
+  font-size: 0.95rem;
+  outline: none;
+  transition: border-color 0.2s;
+}
+
+.searchInput:focus { border-color: var(--primary); }
+
+/* Vagas Grid */
+.vagasGrid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(320px, 1fr));
+  gap: 1.5rem;
+}
+
+.vagaCard {
+  background: var(--bg-card);
+  border: 1px solid var(--border);
+  border-radius: 14px;
+  padding: 1.75rem;
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  transition: border-color 0.2s, transform 0.2s;
+}
+
+.vagaCard:hover { border-color: var(--primary); transform: translateY(-3px); }
+
+.vagaHeader {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-start;
+  gap: 1rem;
+}
+
+.vagaCargo { font-size: 1.05rem; font-weight: 700; margin-bottom: 0.25rem; }
+.vagaEmpresa { font-size: 0.85rem; color: var(--secondary); font-weight: 600; }
+
+.nivelBadge {
+  padding: 0.25rem 0.75rem;
+  border-radius: 999px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  white-space: nowrap;
+  flex-shrink: 0;
+}
+
+.estagiário { background: rgba(246,173,85,0.15); color: var(--warning); border: 1px solid rgba(246,173,85,0.3); }
+.júnior { background: rgba(0,212,170,0.1); color: var(--secondary); border: 1px solid rgba(0,212,170,0.3); }
+.pleno { background: rgba(108,99,255,0.15); color: var(--primary-light); border: 1px solid rgba(108,99,255,0.3); }
+.sênior { background: rgba(252,129,129,0.1); color: var(--accent); border: 1px solid rgba(252,129,129,0.3); }
+
+.vagaDesc { font-size: 0.88rem; color: var(--text-secondary); line-height: 1.6; }
+
+.vagaMeta {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.75rem;
+  font-size: 0.82rem;
+  color: var(--text-secondary);
+}
+
+.skills { display: flex; flex-wrap: wrap; gap: 0.4rem; }
+.skillTag {
+  padding: 0.25rem 0.65rem;
+  background: rgba(108,99,255,0.1);
+  border: 1px solid rgba(108,99,255,0.25);
+  border-radius: 6px;
+  font-size: 0.78rem;
+  color: var(--primary-light);
+}
+
+.empty {
+  grid-column: 1 / -1;
+  text-align: center;
+  color: var(--text-secondary);
+  padding: 3rem;
+  background: var(--bg-card);
+  border-radius: 12px;
+  border: 1px dashed var(--border);
+}
+
+@media (max-width: 600px) {
+  .formGrid { grid-template-columns: 1fr; }
+}

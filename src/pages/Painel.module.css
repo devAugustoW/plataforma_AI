@@ -1,0 +1,138 @@
+.page { padding: 2.5rem 0 4rem; min-height: 100vh; }
+
+.container { max-width: 1100px; margin: 0 auto; padding: 0 2rem; }
+
+.title { font-size: 2rem; font-weight: 800; letter-spacing: -1px; margin-bottom: 0.4rem; }
+.sub { color: var(--text-secondary); font-size: 1rem; margin-bottom: 2.5rem; }
+
+.kpiGrid { display: grid; grid-template-columns: repeat(6, 1fr); gap: 1rem; margin-bottom: 2rem; }
+
+.kpiCard {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 12px;
+  padding: 1.5rem 1rem; display: flex; flex-direction: column; align-items: center; gap: 0.4rem;
+  text-align: center; transition: border-color 0.2s, transform 0.2s;
+}
+.kpiCard:hover { border-color: var(--primary); transform: translateY(-3px); }
+
+.kpiIcon { font-size: 1.5rem; }
+.kpiNum { font-size: 1.75rem; font-weight: 800; }
+.kpiLabel { font-size: 0.75rem; color: var(--text-secondary); }
+
+.card {
+  background: var(--bg-card); border: 1px solid var(--border); border-radius: 16px;
+  padding: 2rem; margin-bottom: 2rem;
+}
+
+.cardTitle { font-size: 1.2rem; font-weight: 700; margin-bottom: 0.25rem; }
+.cardSub { font-size: 0.85rem; color: var(--text-secondary); margin-bottom: 1.5rem; }
+
+/* Pipeline */
+.pipeline {
+  display: flex; align-items: center; gap: 1rem; flex-wrap: wrap;
+  justify-content: space-around; margin-top: 1.5rem;
+}
+
+.pipeStep { display: flex; flex-direction: column; align-items: center; gap: 0.5rem; }
+.pipeNum { font-size: 2rem; font-weight: 800; }
+.pipeLine { width: 60px; height: 4px; background: var(--border); border-radius: 2px; }
+.pipeLabel { font-size: 0.82rem; color: var(--text-secondary); }
+.pipeArrow { font-size: 1.5rem; color: var(--border); }
+
+/* Table */
+.table { display: flex; flex-direction: column; gap: 0; }
+
+.tableHeader {
+  display: grid;
+  grid-template-columns: 40px 1fr 100px 1fr 140px 110px;
+  gap: 1rem; padding: 0.6rem 1rem;
+  font-size: 0.75rem; font-weight: 700; color: var(--text-secondary);
+  text-transform: uppercase; letter-spacing: 0.5px;
+  border-bottom: 1px solid var(--border);
+}
+
+.tableRow {
+  display: grid;
+  grid-template-columns: 40px 1fr 100px 1fr 140px 110px;
+  gap: 1rem; padding: 0.9rem 1rem;
+  border-bottom: 1px solid var(--border);
+  align-items: center;
+  transition: background 0.15s;
+}
+
+.tableRow:last-child { border-bottom: none; }
+.tableRow:hover { background: rgba(255,255,255,0.02); }
+
+.first { background: rgba(255, 215, 0, 0.04); }
+.second { background: rgba(192, 192, 192, 0.03); }
+.third { background: rgba(205, 127, 50, 0.03); }
+
+.rankPos { font-size: 0.95rem; font-weight: 700; text-align: center; }
+
+.candidatoCell { display: flex; align-items: center; gap: 0.75rem; min-width: 0; }
+
+.avatar {
+  width: 36px; height: 36px; border-radius: 50%; background: var(--gradient);
+  display: flex; align-items: center; justify-content: center;
+  font-size: 0.9rem; font-weight: 700; color: white; flex-shrink: 0;
+}
+
+.candidatoName { font-size: 0.9rem; font-weight: 600; white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+.candidatoFormacao { font-size: 0.75rem; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.nivelTag {
+  padding: 0.2rem 0.6rem; border: 1px solid var(--border); border-radius: 6px;
+  font-size: 0.72rem; font-weight: 600; color: var(--text-secondary); white-space: nowrap;
+}
+
+.vagaCell { font-size: 0.85rem; color: var(--text-secondary); white-space: nowrap; overflow: hidden; text-overflow: ellipsis; }
+
+.scoreCell { display: flex; align-items: center; gap: 0.6rem; }
+.scoreBar { flex: 1; height: 6px; background: var(--border); border-radius: 3px; overflow: hidden; }
+.scoreVal { font-size: 0.85rem; font-weight: 700; width: 30px; text-align: right; }
+
+.statusBadge {
+  padding: 0.25rem 0.7rem; border: 1px solid; border-radius: 999px;
+  font-size: 0.72rem; font-weight: 700; white-space: nowrap; text-align: center;
+}
+
+/* Empty State */
+.emptyState {
+  background: var(--bg-card); border: 1px dashed var(--border); border-radius: 16px;
+  padding: 4rem 2rem; text-align: center; margin-bottom: 2rem;
+  display: flex; flex-direction: column; align-items: center; gap: 0.75rem;
+}
+
+.emptyIcon { font-size: 3rem; }
+.emptyState h3 { font-size: 1.2rem; font-weight: 700; }
+.emptyState p { color: var(--text-secondary); font-size: 0.9rem; }
+
+.btnLink {
+  margin-top: 0.5rem; padding: 0.7rem 1.5rem; background: var(--gradient);
+  border-radius: 10px; color: white; font-weight: 600; font-size: 0.9rem;
+  display: inline-block; transition: opacity 0.2s;
+}
+.btnLink:hover { opacity: 0.85; }
+
+/* Vaga Ranking Header */
+.vagaRankHeader { display: flex; justify-content: space-between; align-items: flex-start; margin-bottom: 1.5rem; gap: 1rem; }
+.countBadge { padding: 0.3rem 0.9rem; background: rgba(108,99,255,0.15); border: 1px solid rgba(108,99,255,0.3); border-radius: 999px; font-size: 0.78rem; color: var(--primary-light); font-weight: 600; white-space: nowrap; flex-shrink: 0; }
+
+/* Vaga ranking table (5 cols) */
+.vagaRankHeader ~ .table .tableHeader,
+.vagaRankHeader ~ .table .tableRow {
+  grid-template-columns: 40px 1fr 100px 140px 110px;
+}
+
+@media (max-width: 900px) {
+  .kpiGrid { grid-template-columns: repeat(3, 1fr); }
+  .tableHeader, .tableRow { grid-template-columns: 36px 1fr 80px 110px 90px; }
+  .tableHeader span:nth-child(4), .tableRow > *:nth-child(4) { display: none; }
+}
+
+@media (max-width: 600px) {
+  .kpiGrid { grid-template-columns: repeat(2, 1fr); }
+  .tableHeader, .tableRow { grid-template-columns: 36px 1fr 100px 90px; }
+  .tableHeader span:nth-child(3), .tableRow > *:nth-child(3) { display: none; }
+  .pipeline { gap: 0.5rem; }
+  .pipeArrow { display: none; }
+}
