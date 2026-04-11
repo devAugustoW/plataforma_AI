@@ -3,79 +3,79 @@ import styles from './Home.module.css';
 
 const concepts = [
   {
-    icon: '📋',
-    title: 'ATS',
-    subtitle: 'Applicant Tracking System',
-    desc: 'Filtra currículos automaticamente por palavras-chave antes de chegar ao RH humano.',
+    icon: '🔍',
+    title: 'Triagem Inteligente',
+    subtitle: 'Análise automatizada',
+    desc: 'Nossa IA analisa currículos e compara competências com os requisitos da vaga em segundos.',
   },
   {
-    icon: '🧠',
-    title: 'ML no RH',
-    subtitle: 'Machine Learning',
-    desc: 'IA aprende com contratações anteriores para prever o candidato ideal para cada vaga.',
+    icon: '🎯',
+    title: 'Matching de Perfis',
+    subtitle: 'Compatibilidade precisa',
+    desc: 'Algoritmo que cruza habilidades, experiência e nível profissional para encontrar o candidato ideal.',
   },
   {
-    icon: '💬',
-    title: 'Chatbot',
-    subtitle: 'Recrutamento Digital',
-    desc: 'Assistente virtual que conduz triagem inicial e entrevistas via conversa automática.',
+    icon: '📊',
+    title: 'Painel em Tempo Real',
+    subtitle: 'Visão completa do processo',
+    desc: 'Acompanhe rankings, scores e o pipeline de seleção em um painel centralizado e intuitivo.',
   },
   {
     icon: '🧩',
-    title: 'Perfil',
-    subtitle: 'Análise Comportamental',
-    desc: 'IA analisa respostas, tom de voz e linguagem para mapear o perfil comportamental.',
+    title: 'Dinâmicas com IA',
+    subtitle: 'Avaliação comportamental',
+    desc: 'Simulações de cases reais com feedback automático sobre comunicação, liderança e tomada de decisão.',
   },
   {
-    icon: '⚖️',
-    title: 'Viés',
-    subtitle: 'Viés Algorítmico',
-    desc: 'Quando a IA replica preconceitos humanos dos dados históricos de contratação.',
+    icon: '🛡️',
+    title: 'Ética e Transparência',
+    subtitle: 'IA responsável',
+    desc: 'Comprometidos com processos justos, sem viés algorítmico e com total transparência nos critérios.',
   },
 ];
 
 const applications = [
   {
     num: '01',
-    title: 'Triagem de Currículos',
-    desc: 'IBM Watson e sistemas ATS filtram candidatos por habilidades técnicas (Python, React, SQL) antes de qualquer humano visualizar o perfil.',
-    icon: '🔍',
+    title: 'Cadastre sua Vaga',
+    desc: 'Defina o cargo, as skills necessárias, o nível de experiência e os detalhes da oportunidade em poucos cliques.',
+    icon: '📋',
   },
   {
     num: '02',
-    title: 'Entrevistas por Vídeo com IA',
-    desc: 'Plataformas como HireVue analisam expressão facial, tom de voz e vocabulário do candidato para gerar score automático.',
-    icon: '🎥',
+    title: 'Receba Candidatos',
+    desc: 'Candidatos se inscrevem informando suas competências, formação e experiência profissional.',
+    icon: '👥',
   },
   {
     num: '03',
-    title: 'Matching de Vagas',
-    desc: 'LinkedIn usa IA para sugerir candidatos e vagas compatíveis com base em histórico, skills e comportamento na plataforma.',
-    icon: '🔗',
+    title: 'Triagem Automática',
+    desc: 'A IA calcula o score de compatibilidade entre cada candidato e a vaga, gerando um ranking objetivo.',
+    icon: '🤖',
   },
   {
     num: '04',
-    title: 'Dinâmicas Gamificadas',
-    desc: 'Empresas como Unilever e grandes techs usam jogos com IA para avaliar raciocínio lógico e comportamento em grupo.',
-    icon: '🎮',
+    title: 'Acompanhe pelo Painel',
+    desc: 'Visualize aprovados, reprovados e candidatos em análise com métricas claras para tomar a melhor decisão.',
+    icon: '📊',
   },
 ];
 
 const tips = [
   {
     num: '1',
-    title: 'Use palavras-chave técnicas no currículo',
-    desc: 'ATS filtra por skills — sem as palavras certas, seu currículo nem chega ao RH.',
+    title: 'Processos mais rápidos e objetivos',
+    desc: 'Reduza o tempo de triagem de dias para minutos, sem perder a qualidade na seleção dos candidatos.',
   },
   {
     num: '2',
-    title: 'Otimize seu LinkedIn',
-    desc: 'Algoritmos do LinkedIn aumentam sua visibilidade para recrutadores que buscam por habilidades.',
+    title: 'Decisões baseadas em dados',
+    desc: 'Scores de compatibilidade e rankings eliminam achismos e trazem transparência para cada etapa.',
   },
   {
     num: '3',
-    title: 'Prepare-se para chatbots',
-    desc: 'Respostas objetivas e com exemplos práticos funcionam melhor com IAs entrevistadoras.',
+    title: 'Experiência justa para o candidato',
+    desc: 'Critérios claros e padronizados garantem que todo candidato seja avaliado pelas mesmas competências.',
   },
 ];
 
@@ -84,53 +84,53 @@ export default function Home() {
     <div className={styles.page}>
       {/* Hero */}
       <section className={styles.hero}>
-        <div className={styles.heroBadge}>FÓRUM ACADÊMICO — ADS · Faculdade Senac PE · 2026</div>
         <h1 className={styles.heroTitle}>
-          IA em Processos<br />
-          <span className={styles.gradient}>Seletivos e Dinâmicas</span><br />
-          de Grupo
+          Recrutamento<br />
+          <span className={styles.gradient}>inteligente</span> para quem<br />
+          valoriza pessoas
         </h1>
         <p className={styles.heroSub}>
-          Como a inteligência artificial está transformando o recrutamento e seleção
+          A RecrutaAI conecta empresas e talentos com triagem automatizada, matching de competências e um processo seletivo mais ágil, justo e transparente.
         </p>
         <div className={styles.heroActions}>
           <Link to="/vagas" className={styles.btnPrimary}>Explorar Vagas</Link>
-          <Link to="/triagem" className={styles.btnOutline}>Simular Triagem IA</Link>
+          <Link to="/triagem" className={styles.btnOutline}>Iniciar Triagem</Link>
         </div>
         <div className={styles.heroStat}>
           <div className={styles.statBox}>
-            <span className={styles.statNum}>70%</span>
-            <span className={styles.statLabel}>das grandes empresas já usam IA no recrutamento</span>
+            <span className={styles.statNum}>IA</span>
+            <span className={styles.statLabel}>triagem automatizada com score de compatibilidade</span>
           </div>
           <div className={styles.statBox}>
             <span className={styles.statNum}>5x</span>
-            <span className={styles.statLabel}>mais rápido com triagem automatizada por IA</span>
+            <span className={styles.statLabel}>mais rápido do que processos manuais de seleção</span>
           </div>
           <div className={styles.statBox}>
             <span className={styles.statNum}>100%</span>
-            <span className={styles.statLabel}>dos profissionais de TI são recrutados online</span>
+            <span className={styles.statLabel}>transparente nos critérios de avaliação</span>
           </div>
         </div>
       </section>
 
-      {/* Intro */}
+      {/* Quem Somos */}
       <section className={styles.section}>
         <div className={styles.container}>
           <div className={styles.introGrid}>
             <div>
-              <span className={styles.tag}>01 INTRODUÇÃO AO TEMA</span>
-              <h2 className={styles.sectionTitle}>O cenário mudou</h2>
+              <span className={styles.tag}>SOBRE NÓS</span>
+              <h2 className={styles.sectionTitle}>Quem somos</h2>
               <p className={styles.introText}>
-                Empresas recebem centenas de currículos por vaga e precisam de agilidade para triagem e seleção.
-                A Inteligência Artificial entrou para automatizar etapas, reduzir vieses humanos e tornar o processo
-                mais eficiente — mas também traz novos desafios éticos.
+                A RecrutaAI é uma plataforma de recrutamento e seleção que utiliza inteligência artificial
+                para tornar processos seletivos mais eficientes, justos e acessíveis — tanto para empresas
+                quanto para candidatos.
               </p>
               <div className={styles.callout}>
-                💡 <strong>Você já foi triado por uma IA sem saber?</strong>
+                💡 <strong>Nossa missão: conectar talentos às oportunidades certas com tecnologia e transparência.</strong>
               </div>
               <p className={styles.introText}>
-                Nosso objetivo: mostrar como a IA atua em processos seletivos, seus impactos práticos e o que isso
-                significa para quem entra no mercado de TI.
+                Acreditamos que a tecnologia deve servir às pessoas. Por isso, combinamos automação inteligente
+                com critérios claros e auditáveis, garantindo que cada candidato seja avaliado de forma justa
+                e que recrutadores tomem decisões baseadas em dados concretos.
               </p>
             </div>
             <div className={styles.introVisual}>
@@ -154,11 +154,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Concepts */}
+      {/* Diferenciais */}
       <section className={`${styles.section} ${styles.sectionDark}`}>
         <div className={styles.container}>
-          <span className={styles.tag}>02 CONCEITOS-CHAVE</span>
-          <h2 className={styles.sectionTitle}>Princípios fundamentais</h2>
+          <span className={styles.tag}>DIFERENCIAIS</span>
+          <h2 className={styles.sectionTitle}>Por que a RecrutaAI é diferente</h2>
           <div className={styles.conceptsGrid}>
             {concepts.map((c) => (
               <div key={c.title} className={styles.conceptCard}>
@@ -172,11 +172,11 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Applications */}
+      {/* Como Funciona */}
       <section className={styles.section}>
         <div className={styles.container}>
-          <span className={styles.tag}>03 APLICAÇÕES PRÁTICAS</span>
-          <h2 className={styles.sectionTitle}>IA na gestão de empresas de TI</h2>
+          <span className={styles.tag}>COMO FUNCIONA</span>
+          <h2 className={styles.sectionTitle}>Seu processo seletivo em 4 etapas</h2>
           <div className={styles.appGrid}>
             {applications.map((a) => (
               <div key={a.num} className={styles.appCard}>
@@ -192,51 +192,43 @@ export default function Home() {
         </div>
       </section>
 
-      {/* Criticisms */}
+      {/* Nosso Compromisso */}
       <section className={`${styles.section} ${styles.sectionDark}`}>
         <div className={styles.container}>
-          <span className={styles.tag}>04 CRÍTICAS E LIMITAÇÕES</span>
-          <h2 className={styles.sectionTitle}>O outro lado da moeda</h2>
-          <div className={styles.caseBox}>
-            <span className={styles.caseWarning}>⚠️ CASO REAL — AMAZON</span>
-            <p className={styles.caseText}>
-              A Amazon criou um sistema de triagem por IA que passou a discriminar mulheres porque aprendeu com
-              um histórico de contratações majoritariamente masculino. O sistema foi desativado após causar grande repercussão.
-            </p>
-          </div>
+          <span className={styles.tag}>NOSSO COMPROMISSO</span>
+          <h2 className={styles.sectionTitle}>Tecnologia com responsabilidade</h2>
           <div className={styles.criticsGrid}>
             <div className={styles.criticCard}>
               <span className={styles.criticIcon}>🤖</span>
-              <h3>Falta de Humanização</h3>
-              <p>A IA não capta superações pessoais, contexto de vida ou potencial não comprovado em papel.</p>
+              <h3>IA Responsável</h3>
+              <p>Nossos algoritmos são auditáveis e projetados para evitar vieses discriminatórios nas avaliações.</p>
             </div>
             <div className={styles.criticCard}>
               <span className={styles.criticIcon}>🌐</span>
-              <h3>Exclusão Digital</h3>
-              <p>Candidatos sem acesso a tecnologia ficam em desvantagem nas plataformas digitais.</p>
+              <h3>Inclusão Digital</h3>
+              <p>Interface acessível e intuitiva para que qualquer candidato participe do processo sem barreiras.</p>
             </div>
             <div className={styles.criticCard}>
               <span className={styles.criticIcon}>🔒</span>
-              <h3>Privacidade de Dados</h3>
-              <p>Quem garante o que as empresas fazem com dados coletados em entrevistas por IA?</p>
+              <h3>Proteção de Dados</h3>
+              <p>Seus dados são tratados com total segurança e utilizados exclusivamente para o processo seletivo.</p>
             </div>
             <div className={styles.criticCard}>
               <span className={styles.criticIcon}>⚖️</span>
-              <h3>Dependência Excessiva</h3>
-              <p>Gestores podem perder a capacidade de julgamento humano ao confiar 100% na IA.</p>
+              <h3>Decisão Humana Final</h3>
+              <p>A IA apoia e agiliza, mas a palavra final é sempre do recrutador — tecnologia a serviço das pessoas.</p>
             </div>
           </div>
         </div>
       </section>
 
-      {/* Tips */}
+      {/* Por que a RecrutaAI */}
       <section className={styles.section}>
         <div className={styles.container}>
-          <span className={styles.tag}>05 PARA QUEM ESTÁ EM ADS</span>
-          <h2 className={styles.sectionTitle}>Conexão com o mundo do trabalho</h2>
+          <span className={styles.tag}>VANTAGENS</span>
+          <h2 className={styles.sectionTitle}>Por que escolher a RecrutaAI</h2>
           <p className={styles.tipsIntro}>
-            A chance de trabalhar diretamente com ferramentas de IA no RH é altíssima — como dev, analista ou consultor.
-            Entender como a IA te avalia te dá vantagem competitiva no mercado.
+            Seja você recrutador ou candidato, nossa plataforma foi pensada para tornar cada etapa do processo seletivo mais clara, rápida e justa.
           </p>
           <div className={styles.tipsGrid}>
             {tips.map((t) => (
@@ -256,13 +248,13 @@ export default function Home() {
       <section className={styles.ctaSection}>
         <div className={styles.container}>
           <div className={styles.ctaBox}>
-            <h2 className={styles.ctaTitle}>🚀 RecrutaAI — Simulador de Processo Seletivo</h2>
+            <h2 className={styles.ctaTitle}>Comece agora com a RecrutaAI</h2>
             <p className={styles.ctaDesc}>
-              O app simula todas as etapas de um processo seletivo real, permitindo que recrutadores cadastrem vagas
-              e candidatos, e a IA realize triagem automática com pontuação de compatibilidade.
+              Cadastre vagas, receba candidatos e deixe a IA cuidar da triagem. Acompanhe todo o processo
+              seletivo em um painel completo com scores, rankings e status em tempo real.
             </p>
             <div className={styles.steps}>
-              {['Cadastro de Vaga', 'Cadastro do Candidato', 'Triagem por IA', 'Simulação de Dinâmica', 'Painel do Recrutador'].map((s, i) => (
+              {['Cadastro de Vaga', 'Inscrição do Candidato', 'Triagem por IA', 'Dinâmica Comportamental', 'Painel do Recrutador'].map((s, i) => (
                 <div key={s} className={styles.step}>
                   <span className={styles.stepNum}>{i + 1}</span>
                   <span className={styles.stepLabel}>{s}</span>
@@ -279,8 +271,8 @@ export default function Home() {
 
       {/* Footer */}
       <footer className={styles.footer}>
-        <p>TIME: Rafael Barbosa, Pedro Lucas, Israel Soares, Hugo Pires, Zaion e Augusto</p>
-        <p>Faculdade Senac PE · Análise e Desenvolvimento de Sistemas · 2026</p>
+        <p>RecrutaAI &middot; Recrutamento inteligente</p>
+        <p>&copy; 2026 RecrutaAI. Todos os direitos reservados.</p>
       </footer>
     </div>
   );
